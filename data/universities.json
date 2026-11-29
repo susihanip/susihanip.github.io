@@ -398,15 +398,16 @@
    "types": [
     "학생부교과",
     "학생부종합",
-    "논술"
+    "논술",
+    "실기"
    ],
-   "quota": "수원 — 교과(고교추천) · 종합 · 논술우수자 · 실기",
+   "quota": "정원 외 포함 1,623명 — 교과 365 (고교추천) · 학생부종합 1,066 (ACE 519 · 첨단융합인재 244 · 고른기회1 94 · 고른기회2 58 · 지역의사선발 6 · 특수교육대상자 10 · 국방IT우수인재1 23 · 특성화고등을졸업한재직자 112) · 논술 182 · 실기 10 (체육우수자(축구))",
    "schedule": "2026. 9. 7.(월) 09:00 ~ 9. 11.(금) 18:00",
-   "summary": "고교추천 교과 | 학생부종합 서류100% | 논술우수자 | 의학과 면접 | 전형별 수능최저 상이",
-   "keywords": "고교추천 논술우수자 기회균형 농어촌 특성화고재직자 실기",
-   "noticeUrl": "https://www.iajou.ac.kr/mojib/?m_type=SUSI",
-   "pdfUrl": "https://www.iajou.ac.kr/upload_data/mojib/20260825111418_62.pdf",
-   "shortsUrl": "",
+   "summary": "지역의사선발전형 신설 6명(진료권 재학·거주·3배수→70+면접 30) | 고교추천 교과 100 | 학생부종합 1단계 서류 100(3배수)→70+면접 30 | 논술 80+교과 20(120분) | 체육우수자 실적 40+실기 30+면접 25 | 수능최저 고교추천 2합 5(의학과 6)·의약계열 3합 6/5",
+   "keywords": "고교추천 ACE 첨단융합인재 지역의사선발 고른기회1 고른기회2 특수교육대상자 국방IT우수인재1 특성화고등을졸업한재직자 논술우수자 체육우수자 축구 첨단스마트산업공학과 첨단에코에너지공학과 AI컴퓨터공학부",
+   "noticeUrl": "https://www.iajou.ac.kr/notice/view.php?bn=78498&m_type=SUSI",
+   "pdfUrl": "https://www.iajou.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=4601",
+   "shortsUrl": "https://youtube.com/shorts/uWGZRuULiss",
    "region": "수도권"
   },
   {

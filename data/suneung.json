@@ -1667,31 +1667,147 @@
  },
  "gachon": {
   "교과": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "학생부우수자",
-    "지역의사선발"
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "학생부우수자 인문·자연"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "학생부우수자 바이오로직스학과"
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 1,
+     "label": "학생부우수자 의예과"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 1,
+     "label": "학생부우수자 한의예과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "학생부우수자 약학과"
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 1,
+     "label": "지역의사선발 의예과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "농어촌(교과) 의예과"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 1,
+     "label": "농어촌(교과) 한의예과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "농어촌(교과) 약학과"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "지역균형",
+    "특성화고교"
+   ],
+   "applied": [],
+   "range": [
+    1,
+    6
+   ],
+   "has_any_none": true
   },
   "종합": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "가천의약학"
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 1,
+     "label": "가천의약학 의예과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "가천의약학 약학과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "교육기회균형 약학과"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "가천바람개비",
+    "기회균형(약학과 외)",
+    "농어촌(종합)",
+    "특성화고졸재직자",
+    "조기취업형계약학과"
+   ],
+   "applied": [],
+   "range": [
+    1,
+    6
+   ],
+   "has_any_none": true
   },
   "논술": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 1,
+     "limit": 3,
+     "label": "논술 인문·자연(의·한의·약학·바이오로직스 제외)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "논술 바이오로직스학과"
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 1,
+     "label": "논술 의예과"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 1,
+     "label": "논술 한의예과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "논술 약학과"
+    }
    ],
-   "range": null,
+   "none": [],
+   "applied": [],
+   "range": [
+    1,
+    5
+   ],
    "has_any_none": false
   }
  },

@@ -265,7 +265,7 @@ def suneung_block(uid, suneung):
     if not d:
         return None
     parts = []
-    for kind in ("교과", "종합", "논술"):
+    for kind in ("교과", "종합", "논술", "실기"):
         v = d.get(kind)
         if not v:
             continue

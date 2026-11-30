@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "channel": {
   "name": "수시한입",
   "handle": "@susihanip",
@@ -902,20 +902,20 @@
   {
    "id": "inu",
    "name": "인천대학교",
-   "campus": "인천캠퍼스",
+   "campus": "인천 송도 · 미추홀",
    "region": "수도권",
    "types": [
     "학생부교과",
     "학생부종합",
-    "논술"
+    "실기"
    ],
-   "quota": "수시 1,817명 (교과 804 · 종합 858 · 논술 155)",
-   "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "교과·종합 균형 | 인천 지역인재",
-   "keywords": "학생부교과 학생부종합 논술 지역인재",
-   "noticeUrl": "https://admission.inu.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정원 외 포함 1,818명 — 학생부교과 804 (교과성적우수자 456 · 지역균형 293 · 사회통합 55) · 학생부종합 858 (자기추천 694 · 기회균형 110 · 특수교육대상자 48 · 서해5도출신자 6) · 실기/실적 156 (실기우수자 137 · 특기자 18 · 서해5도출신자(공연) 1), 정원 내 1,763 · 정원 외 55 · 입학정원 2,516명",
+   "schedule": "2026. 9. 7. ~ 9. 11. (서류 ~9. 15. 18:00)",
+   "summary": "교과성적우수자 수능최저 2개 영역 완화 | 자기추천 694 | 정보기술대학 → 인공지능대학 · 운동건강학부 → 스포츠의학부",
+   "keywords": "학생부교과 학생부종합 자기추천 교과성적우수자 실기우수자 특기자 인공지능대학 스포츠의학부 송도 수능최저",
+   "noticeUrl": "https://admission.inu.ac.kr/submenu.do?menuurl=7dcKmGI5ZvQB9F1mAEBAGg%3D%3D",
+   "pdfUrl": "https://admission.inu.ac.kr/file/download.do?sfn=20260826092629801_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%9D%B8%EC%B2%9C%EB%8C%80%ED%95%99%EA%B5%90+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95+(1).pdf&ofn=2027_inu_susi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/vOei7bRtaKA"
   },
   {
    "id": "hansung",

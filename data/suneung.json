@@ -1829,7 +1829,9 @@
     "농어촌학생",
     "기초생활수급자등 선발"
    ],
-   "applied": [],
+   "applied": [
+    "교과성적우수자"
+   ],
    "range": [
     7,
     7
@@ -1839,7 +1841,11 @@
   "종합": {
    "criteria": [],
    "none": [
-    "공통"
+    "KGU학생부종합",
+    "SW우수자",
+    "기회균형선발",
+    "사회배려대상자",
+    "특수교육대상자"
    ],
    "applied": [],
    "range": null,
@@ -1847,12 +1853,24 @@
   },
   "논술": {
    "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "none": [
+    "논술우수자"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "예능실기우수자",
+    "체육실기우수자",
+    "체육특기자",
+    "특성화고졸업자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "sungshin": {

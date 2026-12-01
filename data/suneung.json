@@ -1687,22 +1687,38 @@
  },
  "smu": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 10,
+     "label": "천안 학생부교과전형 인문·자연·예체능(간호학과 제외)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 8,
+     "label": "천안 간호학과"
+    }
+   ],
    "none": [
-    "고교추천",
-    "서해 5 도학생"
+    "고교추천(서울)",
+    "서해5도학생(서울)"
    ],
    "applied": [],
-   "range": null,
+   "range": [
+    8,
+    10
+   ],
    "has_any_none": true
   },
   "종합": {
    "criteria": [],
    "none": [
-    "상명인재",
+    "상명인재(서울·천안)",
     "기회균형",
     "특수교육대상자",
-    "특성화고졸재직자 ※"
+    "특성화고졸재직자"
    ],
    "applied": [],
    "range": null,
@@ -1710,12 +1726,22 @@
   },
   "논술": {
    "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "none": [
+    "논술(서울)"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기(서울·천안)",
+    "특기자(체육)"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "gachon": {

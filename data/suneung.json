@@ -1646,14 +1646,43 @@
   }
  },
  "mju": {
-  "논술": {
+  "교과": {
    "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "none": [
+    "학교장추천",
+    "교과면접",
+    "기회균형",
+    "특성화고교",
+    "만학도",
+    "특성화고등졸재직자",
+    "특수교육대상자"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "명지인재면접",
+    "명지인재서류",
+    "크리스천리더",
+    "사회적배려대상자",
+    "농어촌학생"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자",
+    "특기자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "smu": {

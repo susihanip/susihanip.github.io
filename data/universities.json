@@ -716,20 +716,20 @@
   {
    "id": "mju",
    "name": "명지대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울(인문) · 용인(자연)",
    "region": "서울",
    "types": [
     "학생부교과",
     "학생부종합",
-    "논술"
+    "실기"
    ],
-   "quota": "수시 2,027명 (교과 887 · 종합 920 · 논술 170 외 50)",
+   "quota": "정원 외 포함 2,027명 — 교과 887 (학교장추천 299 · 교과면접 269 · 특성화고등졸재직자 147 · 기회균형 60 · 특수교육대상자 50 · 특성화고교 37 · 만학도 25) · 종합 920 (명지인재면접 379 · 명지인재서류 361 · 농어촌 93 · 크리스천리더 52 · 사회적배려 35) · 실기/실적 170 (실기우수자 139 · 특기자 31) · 재외국민 50, 정원 내 1,650 · 정원 외 377 · 입학정원 2,527명",
    "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "교과·종합 균형 | 서울·용인 캠퍼스",
-   "keywords": "학생부교과 학생부종합 논술",
-   "noticeUrl": "https://enter.mju.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "summary": "수능최저 전형 14개 전부 미적용 | 수시 2,027명, 교과면접 269명·학교장추천 299명",
+   "keywords": "학생부교과 학생부종합 실기 명지인재 교과면접 학교장추천 수능최저 미적용 AI컴퓨터공학 인문 서울 자연 용인",
+   "noticeUrl": "https://iphak.mju.ac.kr/pages/?b=B_1_1&bn=30136&cate=%EC%88%98%EC%8B%9C&m=read&p=9",
+   "pdfUrl": "https://iphak.mju.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=10641",
+   "shortsUrl": "https://youtube.com/shorts/6mqjiqUmFWQ"
   },
   {
    "id": "smu",

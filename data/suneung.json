@@ -2255,14 +2255,24 @@
  },
  "kau": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "교과성적우수자 전 모집단위 (국·수·영·탐 중 2개 영역, 탐구 상위 1과목·한국사 응시 필수)"
+    }
+   ],
    "none": [
     "학교장추천"
    ],
    "applied": [
     "교과성적우수자"
    ],
-   "range": null,
+   "range": [
+    6,
+    6
+   ],
    "has_any_none": true
   },
   "종합": {
@@ -2274,6 +2284,25 @@
    "applied": [],
    "range": null,
    "has_any_none": true
+  },
+  "논술": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "논술우수자 전 모집단위 (국·수·영·탐 중 2개 영역, 탐구 상위 1과목·한국사 응시 필수)"
+    }
+   ],
+   "none": [],
+   "applied": [
+    "논술우수자"
+   ],
+   "range": [
+    6,
+    6
+   ],
+   "has_any_none": false
   }
  },
  "inu": {

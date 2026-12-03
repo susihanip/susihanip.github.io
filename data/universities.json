@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "channel": {
   "name": "수시한입",
   "handle": "@susihanip",
@@ -678,7 +678,7 @@
   {
    "id": "seoultech",
    "name": "서울과학기술대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 노원구 공릉동",
    "region": "서울",
    "types": [
     "학생부교과",
@@ -686,13 +686,13 @@
     "논술",
     "실기"
    ],
-   "quota": "수시 1,747명 (교과 670 · 종합 842 · 논술 162 · 실기 73)",
+   "quota": "수시 1,747명 (전체 2,515명 중 69.5%) — 고교추천 502 · 특성화고졸재직자 168 · 학교생활우수자 496 · 창의융합인재 91 · 논술 162 · 실기 73 · 기회균형 255",
    "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "종합 842명 중심 | 논술 162명",
-   "keywords": "학생부교과 학생부종합 논술 실기",
-   "noticeUrl": "https://admission.seoultech.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "summary": "2027 수시 1,747명 | 수능최저는 고교추천만 2합 7 · 논술 162명은 ST자유전공학부_자연 단일 모집단위 · 양자융합물리학과 신설",
+   "keywords": "학생부교과 학생부종합 논술 실기 고교추천 고교추천전형 학교생활우수자 창의융합인재 ST자유전공학부 양자융합물리학과 공릉역 노원구 국립",
+   "noticeUrl": "https://admission.seoultech.ac.kr/cms/FR_CON/index.do?MENU_ID=130",
+   "pdfUrl": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=130&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "shortsUrl": "https://youtube.com/shorts/mGRDDU2IT2U"
   },
   {
    "id": "kw",

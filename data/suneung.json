@@ -4,7 +4,7 @@
   "base_year": "2027학년도",
   "source": "대입정보포털 어디가(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」 + 수시한입 요강 요약",
   "note": "전형·모집단위·계열별로 기준이 달라 대표값만 담았습니다. 탐구 반영 과목 수, 영어·한국사 조건은 각 대학 요강 원문을 확인하세요.",
-  "collected_at": "2026-12-02"
+  "collected_at": "2026-12-03"
  },
  "snu": {
   "종합": {
@@ -1578,27 +1578,50 @@
      "kind": "sum",
      "count": 2,
      "limit": 7,
-     "label": "고교추천"
+     "label": "고교추천 전 모집단위 (국·수·영·탐 1과목 중 2개 영역, 선택과목 제한 미적용)"
     }
    ],
    "none": [
-    "특성화고졸 재직자"
+    "특성화고졸재직자"
    ],
-   "applied": [],
+   "applied": [
+    "고교추천"
+   ],
    "range": [
     7,
     7
    ],
    "has_any_none": true
   },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "학교생활우수자",
+    "창의융합인재",
+    "기회균형",
+    "군위탁"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
   "논술": {
    "criteria": [],
-   "none": [],
-   "applied": [
+   "none": [
     "논술"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "kw": {

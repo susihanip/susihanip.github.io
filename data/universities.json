@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "channel": {
   "name": "수시한입",
   "handle": "@susihanip",
@@ -848,7 +848,7 @@
   {
    "id": "dongduk",
    "name": "동덕여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 성북구 화랑로13길",
    "region": "서울",
    "types": [
     "학생부교과",
@@ -856,13 +856,13 @@
     "논술",
     "실기"
    ],
-   "quota": "수시 1,186명 (교과 196 · 종합 351 · 논술 266 · 실기 373)",
+   "quota": "수시 1,186명 (정원 내 1,102 · 정원 외 84) — 동덕창의리더 255 · 기회균형 12 · 교과 196 · 논술 266 · 실기 361 · 특기자 12",
    "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "실기 373명·논술 266명 비중 큼",
-   "keywords": "학생부교과 학생부종합 논술 실기",
-   "noticeUrl": "https://admission.dongduk.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "summary": "동덕창의리더 서류100(300%)→40+면접60 · 교과 100% · 논술 약술형 60분 8문항 · 실기 80+교과 20 | 수능최저 교과·논술 2개 영역 합 6, 창의리더는 약학과만 3합 6",
+   "keywords": "학생부교과 학생부종합 논술 실기 동덕창의리더 약술형 수능최저",
+   "noticeUrl": "https://ipsi.dongduk.ac.kr/ipsi/contents/admhelper-notice.do?id=91994&schM=view",
+   "pdfUrl": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Uyrmn",
+   "shortsUrl": "https://youtube.com/shorts/T3l-MwN2x9w"
   },
   {
    "id": "catholic",

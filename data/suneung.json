@@ -4,7 +4,7 @@
   "base_year": "2027학년도",
   "source": "대입정보포털 어디가(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」 + 수시한입 요강 요약",
   "note": "전형·모집단위·계열별로 기준이 달라 대표값만 담았습니다. 탐구 반영 과목 수, 영어·한국사 조건은 각 대학 요강 원문을 확인하세요.",
-  "collected_at": "2026-12-03"
+  "collected_at": "2026-12-04"
  },
  "snu": {
   "종합": {
@@ -2113,13 +2113,16 @@
      "kind": "sum",
      "count": 2,
      "limit": 6,
-     "label": "학생부교과 우수자"
+     "label": "학생부교과우수자"
     },
     {
      "kind": "sum",
      "count": 3,
      "limit": 6,
-     "label": "학생부교과 우수자"
+     "label": "약학과",
+     "flags": {
+      "math": "require"
+     }
     }
    ],
    "none": [],
@@ -2130,14 +2133,56 @@
    ],
    "has_any_none": false
   },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "약학과",
+     "flags": {
+      "math": "require"
+     }
+    }
+   ],
+   "none": [
+    "동덕창의리더 (약학과 제외)",
+    "기회균형",
+    "특성화고 등 고졸재직자"
+   ],
+   "applied": [],
+   "range": [
+    6
+   ],
+   "has_any_none": true
+  },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "논술우수자"
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    6
+   ],
    "has_any_none": false
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자",
+    "특기자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "catholic": {

@@ -2447,23 +2447,44 @@
  },
  "hansung": {
   "교과": {
-   "criteria": [],
-   "none": [
-    "지역균형",
-    "농어촌학생",
-    "특성화고교졸업자"
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "교과우수(주간)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 8,
+     "label": "교과우수(야간)"
+    }
    ],
-   "applied": [
-    "교과우수"
+   "none": [],
+   "applied": [],
+   "range": [
+    7,
+    8
    ],
-   "range": null,
-   "has_any_none": true
+   "has_any_none": false
   },
   "종합": {
    "criteria": [],
    "none": [
     "한성인재",
-    "고른기회"
+    "기회균형(고른기회)",
+    "기회균형(성인학습자)",
+    "기회균형(특성화고졸재직자)"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자"
    ],
    "applied": [],
    "range": null,

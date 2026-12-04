@@ -922,16 +922,20 @@
   {
    "id": "hansung",
    "name": "한성대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 성북(삼선교) · 낙산캠퍼스",
    "region": "서울",
-   "types": [],
-   "quota": "",
-   "schedule": "",
-   "summary": "수시 전형별 인원·일정은 입학처 공지 확인 (2027 수시모집요강)",
-   "keywords": "수시 전형",
-   "noticeUrl": "https://enter.hansung.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "types": [
+    "학생부교과",
+    "학생부종합",
+    "실기"
+   ],
+   "quota": "정원 외 포함 1,139명 (정원 내 951 + 정원 외 188) — 교과우수 260 · 지역균형 188 · 한성인재 310 · 기회균형(고른기회) 45 · 성인학습자 20 · 실기우수자 128 · 농어촌 58 · 특성화고졸업자 21 · 특성화고졸재직자 80 · 재외국민·외국인 29",
+   "schedule": "2026. 9. 7. ~ 9. 11.",
+   "summary": "2027 수시 정원 내 951명·정원 외 188명 | 수능최저는 교과우수만 주간 2개 영역 합 7·야간 합 8 · 지역균형·한성인재·실기 미적용 · 한성인재 서류 100%(면접 없음) · 교과우수 12과목+진로선택 3과목 · 실기 80+교과 20 · 2027 AI패션학부·AI융합디자인학부·AI뷰티디자인학과 개편, AI기계로봇공학과 신설, 야간 4개 학과 폐지",
+   "keywords": "수시 학생부교과 교과우수 지역균형 학생부종합 한성인재 기회균형 고른기회 성인학습자 실기우수자 수능최저 AI패션학부 AI융합디자인학부 AI뷰티디자인학과 AI기계로봇공학과 AI디지털융합인재학부 상상력인재학부 미래모빌리티학과 야간 서울 성북 삼선교 낙산",
+   "noticeUrl": "https://enter.hansung.ac.kr/?m1=menu07&m2=board_detail&id=231553&name=sub04&board=entrance_helper/notice",
+   "pdfUrl": "https://enter.hansung.ac.kr/api/file/get?path=board%2F%2F1aeaf38f-91a9-47a4-b874-087ff7d00097.pdf&ignoreDestFilename=1&destFilename=2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95+v4.pdf",
+   "shortsUrl": "https://youtube.com/shorts/4dv3AAlWnKE"
   },
   {
    "id": "skuniv",

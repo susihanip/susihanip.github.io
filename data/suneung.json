@@ -2006,13 +2006,32 @@
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "논술우수자"
+    }
+   ],
    "none": [],
    "applied": [
     "논술"
    ],
-   "range": null,
+   "range": [
+    7,
+    7
+   ],
    "has_any_none": false
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기/실적 일반학생"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "swu": {

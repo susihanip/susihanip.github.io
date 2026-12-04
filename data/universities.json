@@ -791,7 +791,7 @@
   {
    "id": "sungshin",
    "name": "성신여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 성북(수정) · 강북(운정그린)",
    "region": "서울",
    "types": [
     "학생부교과",
@@ -799,13 +799,13 @@
     "논술",
     "실기"
    ],
-   "quota": "수시 1,342명 (교과 312 · 종합 645 · 논술 159 · 실기 226)",
+   "quota": "정원 외 포함 1,478명 (정원 내 1,342 + 정원 외 136) — 자기주도인재 533 · 기회균형Ⅰ 112 · 지역균형 312(전공 185 + 창의융합학부 127) · 논술 159 · 실기 226 · 재직자 113 · 특수교육 23",
    "schedule": "2026. 9. 8. ~ 9. 11.",
-   "summary": "종합 645명 중심 | 실기 226명",
-   "keywords": "학생부교과 학생부종합 논술 실기",
-   "noticeUrl": "https://ipsi.sungshin.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "summary": "2027 수시 정원 내 1,342명(65.1%) | 수능최저는 지역균형·논술만 2개 영역 합 7 · 자기주도인재 서류 100(3배수)→60+면접 40 · 논술 100분(인문 2·자연 4문항) · 논술고사 10. 3.~10. 4. · 정원 내 1,440→1,342명 · 진로선택 3→4과목",
+   "keywords": "학생부교과 지역균형 학생부종합 자기주도인재 기회균형 논술 실기 수능최저 자유전공 창의융합학부 첨단분야전공 AI융합학과 융합AI반도체공학과 재직자 특수교육 서울 성북 강북 여자대학",
+   "noticeUrl": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=dataroom&bltn_seq=36049&ctg_cd=susi",
+   "pdfUrl": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2919&save_file_nm=dataroom_20260709164605_8099.pdf",
+   "shortsUrl": "https://youtube.com/shorts/4g4O7-a3obo"
   },
   {
    "id": "swu",

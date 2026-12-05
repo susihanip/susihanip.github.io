@@ -2514,30 +2514,35 @@
     {
      "kind": "sum",
      "count": 2,
-     "limit": 6,
-     "label": "학교장 추천"
+     "limit": 7,
+     "label": "학교장추천 일반"
     },
     {
      "kind": "sum",
      "count": 2,
-     "limit": 7,
-     "label": "학교장 추천"
+     "limit": 6,
+     "label": "학교장추천 간호·물리치료"
     },
     {
      "kind": "sum",
      "count": 3,
      "limit": 5,
-     "label": "농어촌",
-     "narrow": 1
+     "label": "약학과(전형 공통)"
     }
    ],
-   "none": [],
+   "none": [
+    "학교장추천 아트앤디자인·체육",
+    "농어촌(약학 제외)",
+    "특성화고교",
+    "특성화고졸재직자",
+    "서해5도"
+   ],
    "applied": [],
    "range": [
-    6,
+    7,
     5
    ],
-   "has_any_none": false
+   "has_any_none": true
   },
   "종합": {
    "criteria": [
@@ -2545,18 +2550,80 @@
      "kind": "sum",
      "count": 3,
      "limit": 5,
-     "label": "기회균형 Ⅱ",
-     "narrow": 1
+     "label": "세움인재 약학과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "기회균형Ⅱ 약학과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "특수교육대상자 약학과"
+    },
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 4,
+     "label": "재림교회목회자추천 일반"
+    },
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 3,
+     "label": "재림교회목회자추천 간호·물리치료"
     }
    ],
    "none": [
-    "세움인재"
+    "세움인재 일반",
+    "기회균형Ⅰ",
+    "S/W인재",
+    "신학특별"
    ],
    "applied": [],
    "range": [
     5,
+    3
+   ],
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 3,
+     "label": "논술우수자 일반"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "논술우수자 약학과"
+    }
+   ],
+   "none": [],
+   "applied": [],
+   "range": [
+    3,
     5
    ],
+   "has_any_none": false
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자",
+    "예체능인재",
+    "학교장추천 아트앤디자인·체육",
+    "농어촌 아트앤디자인·체육",
+    "특수교육대상자 음악·아트앤디자인"
+   ],
+   "applied": [],
+   "range": null,
    "has_any_none": true
   }
  },

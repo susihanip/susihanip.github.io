@@ -3868,5 +3868,71 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "eulji": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의과대학 지역의료인재(일반형)·지역의사선발·지역균형·기회균형·농어촌"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 8,
+     "label": "간호대학 지역균형·기회균형(정원외)·농어촌"
+    },
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 4,
+     "label": "보건과학대학 지역균형·기회균형(정원외)·농어촌"
+    }
+   ],
+   "none": [
+    "특성화고교졸업자",
+    "안경광학과",
+    "의료경영학과"
+   ],
+   "applied": [],
+   "range": [
+    8,
+    4
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 4,
+     "label": "지역의료인재(특별형) 의예과"
+    }
+   ],
+   "none": [
+    "EU면접형",
+    "EU서류형",
+    "기회균형(정원내)"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    4
+   ],
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [],
+   "none": [
+    "논술우수자",
+    "사회기여 및 배려대상자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

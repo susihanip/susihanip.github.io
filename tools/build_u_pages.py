@@ -273,7 +273,10 @@ def suneung_block(uid, suneung):
         for c in v.get("criteria") or []:
             label = c.get("label") or kind
             if c.get("kind") == "sum":
-                crit.append("%s %d합 %s" % (label, c.get("count") or 0, num(c.get("limit"))))
+                if c.get("count") == 1:
+                    crit.append("%s 1개 영역 %s등급" % (label, num(c.get("limit"))))
+                else:
+                    crit.append("%s %d합 %s" % (label, c.get("count") or 0, num(c.get("limit"))))
             elif c.get("kind") == "topN":
                 crit.append("%s %d개 %s등급" % (label, c.get("count") or 0, num(c.get("limit"))))
             else:

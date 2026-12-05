@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "channel": {
   "name": "수시한입",
   "handle": "@susihanip",
@@ -810,7 +810,7 @@
   {
    "id": "swu",
    "name": "서울여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 노원(화랑로 621)",
    "region": "서울",
    "types": [
     "학생부교과",
@@ -818,13 +818,13 @@
     "논술",
     "실기"
    ],
-   "quota": "수시 1,065명 (교과 195 · 종합 677 · 논술 120 · 실기 73)",
-   "schedule": "2026. 9. 8. ~ 9. 11.",
-   "summary": "종합 677명 중심",
-   "keywords": "학생부교과 학생부종합 논술 실기",
-   "noticeUrl": "https://admission.swu.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정원 외 포함 1,080명 (수시 991 + 전형기간 자율모집 89) — 바롬인재서류 183 · 바롬인재면접 202 · SW융합인재 33 · 기독교지도자 23 · 기회균형 사회통합지원 61 · 농어촌 63 · 특성화고졸업자 23 · 교과우수자 185 · 교과우수자(체육) 10 · 논술 120 · 실기 73(미술 65 · 체육 8) · 재외국민·외국인 15 · 특성화고 재직자 89",
+   "schedule": "2026. 9. 8.(화) 10:00 ~ 9. 11.(금) 18:00",
+   "summary": "2027 변경 — AI융합학부(인공지능전공) 신설 · 소프트웨어학과·데이터사이언스학과를 AI융합학부 전공으로 통합 · 메타버스융합콘텐츠 → AI융합콘텐츠전공 · 학부대학 신설(자유전공학부 5개) · 특성화고 재직자 전형 신설 89명 | 수능최저는 교과우수자만 국·수·영·탐 중 2개 영역 등급합 7(탐구 상위 1과목) | 논술은 자유전공학부(광역)에서만 120명(인문사회 80 · 자연 40)",
+   "keywords": "학생부교과 학생부종합 논술 실기 AI융합학부 바롬인재 자유전공 재직자전형",
+   "noticeUrl": "https://admission.swu.ac.kr/bbs/board.php?bo_table=flashpaper&sca=%EC%88%98%EC%8B%9C&wr_id=27978",
+   "pdfUrl": "https://admission.swu.ac.kr/data_new/file/flashpaper/3530441950_QWEkLXsC_afd192bd1ed533958883e87936630143e98821cc.pdf",
+   "shortsUrl": "https://youtube.com/shorts/NSgv2dxoNAE"
   },
   {
    "id": "duksung",

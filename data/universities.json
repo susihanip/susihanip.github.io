@@ -1565,19 +1565,19 @@
   {
    "id": "hallym",
    "name": "한림대학교",
-   "campus": "춘천캠퍼스",
+   "campus": "춘천캠퍼스 (강원특별자치도 춘천시 한림대학길 1)",
    "types": [
     "학생부교과",
     "학생부종합",
     "실기"
    ],
-   "quota": "수시 1,602명 · 2027학년도 총 1,953명 중",
-   "schedule": "2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "학생부교과·종합·실기 병행 | 2027 수시모집요강 게시",
-   "keywords": "학생부교과 학생부종합 실기 한림",
-   "noticeUrl": "https://www.hallym.ac.kr/admission/6070/subview.do",
-   "pdfUrl": "https://www.hallym.ac.kr/pdfView/admission/16/141/fileDownload.do",
-   "shortsUrl": "",
+   "quota": "수시 1,761명 (교과 1,118 · 종합 610 · 특기자 28 · 재외국민 5) · 2027 총 2,151명 중 81.9% · 정원 외는 계열별 총 선발",
+   "schedule": "원서 2026. 9. 7.(월) 09:00 ~ 9. 11.(금) 20:00 · 서류 9. 14.(월) 17:00 · 합격 12. 17.(목) 16:00",
+   "summary": "지역의사전형 신설(의학과 7명·강원 10년 의무복무) · 지역인재 간호(종합) 신설 20명 · 특성화고 폐지 → 교과 기초생활수급자및차상위계층 27명 신설 | 종합 1단계 4배수(의학과 일부 5배수) → 70+면접30, 교과는 교과90+출결10 일괄 | 수능최저는 의학과 3개 전형(3합 4~5)과 교과 간호학과(3합 10)만 적용",
+   "keywords": "학생부교과 학생부종합 실기 한림 지역의사 의생명과학대학 인공지능컴퓨팅학부 의학과 간호학과 한림케어",
+   "noticeUrl": "https://admission.hallym.ac.kr/bbs/admission/957/386173/artclView.do",
+   "pdfUrl": "https://admission.hallym.ac.kr/bbs/admission/957/230175/download.do",
+   "shortsUrl": "https://youtube.com/shorts/u7yArvOsyhU",
    "region": "지방"
   },
   {

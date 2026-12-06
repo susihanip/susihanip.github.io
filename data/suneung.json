@@ -4022,5 +4022,54 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "cha": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "약학대학 (CHA학생부교과·지역균형선발)"
+    }
+   ],
+   "none": [
+    "간호대학",
+    "글로벌미래인재대학"
+   ],
+   "applied": [],
+   "range": [
+    6,
+    6
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "CHA학생부종합 약학대학"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "농어촌학생특별·기회균등특별 약학대학"
+    }
+   ],
+   "none": [
+    "CHA학생부종합·사회통합 간호대학",
+    "글로벌미래인재대학",
+    "사회통합전형"
+   ],
+   "applied": [],
+   "range": [
+    7,
+    6
+   ],
+   "has_any_none": true
+  }
  }
 }

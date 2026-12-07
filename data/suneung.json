@@ -4177,5 +4177,95 @@
    ],
    "has_any_none": true
   }
+ },
+ "cku": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의학과(의예과) 일반전형 (국·영·수 미적분·기하·과탐 2과목 중 상위 3개 영역)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의학과(의예과) 그 외 교과전형 (지역인재·기회균형 등)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "의학과(의예과) 지역기회균형전형"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 9,
+     "label": "간호학과 모든 교과전형 (탐구 사·과 2과목 평균)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 10,
+     "label": "간호학과 지역기회균형전형"
+    }
+   ],
+   "none": [
+    "의예과·간호학과 외 모든 모집단위"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    10
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "의학과(의예과) 일반·지역인재전형"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "의학과(의예과) 지역의사선발전형"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 9,
+     "label": "간호학과 모든 종합전형"
+    }
+   ],
+   "none": [
+    "가톨릭지도자추천전형",
+    "성인학습자전형",
+    "재직자전형",
+    "외국인전형",
+    "의예과·간호학과 외 모든 모집단위"
+   ],
+   "applied": [],
+   "range": [
+    5,
+    9
+   ],
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기전형",
+    "체육특기자전형"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

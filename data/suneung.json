@@ -3936,14 +3936,68 @@
  },
  "inje": {
   "교과": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "학생부교과",
-    "면접"
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 4,
+     "limit": 2,
+     "label": "의예과(지역인재Ⅰ·의예약학·지역의사) 국·수(미적분 또는 기하)·영·과탐 1과목"
+    },
+    {
+     "kind": "sum",
+     "count": 4,
+     "limit": 9,
+     "label": "약학과(지역인재Ⅰ·Ⅱ·의예약학)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "간호학과(교과·지역인재Ⅰ)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "flags": {
+      "math": "require"
+     },
+     "label": "글로컬리더스학부(이공계열) 교과"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 9,
+     "flags": {
+      "math": "require"
+     },
+     "label": "글로컬리더스학부(이공계열) 면접"
+    }
    ],
+   "none": [
+    "그 외 모집단위",
+    "지역인재Ⅱ 일반학과",
+    "특성화고교",
+    "사회배려대상자",
+    "농어촌학생(의예·약학 제외)",
+    "기초생활수급권자(의예·약학 제외)"
+   ],
+   "applied": [],
+   "range": [
+    9,
+    2
+   ],
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기(웹툰영상·음악·스포츠헬스케어)",
+    "체육특기자"
+   ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
   }
  },
  "kyungnam": {

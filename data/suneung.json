@@ -1209,37 +1209,153 @@
  },
  "pusan": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "인문·사회(경영 제외)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "경영학과",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "자연·간호(수학 포함)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "약학부·의예과·치의예과(수학 포함)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [
-    "농어촌학생"
+    "농어촌학생",
+    "음악·한국음악·무용"
    ],
-   "applied": [
-    "학생부교과 , 지역인재"
+   "applied": [],
+   "range": [
+    4,
+    7
    ],
-   "range": null,
    "has_any_none": true
   },
   "종합": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "간호학과",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "약학부",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과 지역인재Ⅰ·지역의사선발",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "치의예과",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
    "none": [
-    "학생부종합",
-    "지역인재",
-    "학생부종합 ( 지역인재 저소득층학생 , 사회"
+    "일반 모집단위",
+    "지역인재 저소득·사회배려자·특성화고·특수교육"
    ],
-   "applied": [
-    "지역의사선발"
+   "applied": [],
+   "range": [
+    4,
+    6
    ],
-   "range": null,
    "has_any_none": true
   },
   "논술": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "인문·사회",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "경영학과",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "label": "자연계열(수학 포함)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "약학부·의예과·치의예과",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "자유전공학부"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    7
+   ],
+   "has_any_none": true
   }
  },
  "knu": {

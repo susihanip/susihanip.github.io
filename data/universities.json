@@ -480,7 +480,7 @@
   {
    "id": "pusan",
    "name": "부산대학교",
-   "campus": "부산캠퍼스",
+   "campus": "부산·양산·밀양",
    "region": "지방",
    "types": [
     "학생부교과",
@@ -488,13 +488,13 @@
     "논술",
     "실기"
    ],
-   "quota": "수시 3,587명 (교과 1,671 · 종합 1,326 · 논술 363 · 실기 227)",
-   "schedule": "2026. 9. 8. ~ 9. 11.",
-   "summary": "교과 1,671명 중심 | 논술 363명 | 예술대·체육 실기 227명",
-   "keywords": "학생부교과 학생부종합 논술 실기 지역인재",
-   "noticeUrl": "https://go.pusan.ac.kr/college_2016/pages/index.asp?b=B_1_1&p=50",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "수시 3,587명 = 정원 내 3,290 + 정원 외 297 (교과 1,671 · 종합 1,326 · 논술 363 · 실기·실적 227)",
+   "schedule": "2026. 9. 8. 10:00 ~ 9. 11. 17:00",
+   "summary": "거점 국립대 최대 규모 | 의예 지역의사선발 31명 신설 | 논술 80+교과 20 | 인문 수능최저 2합 5로 완화",
+   "keywords": "학생부교과 학생부종합 논술 실기 지역인재 지역의사선발 X-모빌리티 스마트가전 AI대학 양산 밀양",
+   "noticeUrl": "https://go.pusan.ac.kr",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000257099&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000014",
+   "shortsUrl": "https://youtube.com/shorts/Mz2d1d0XkhY"
   },
   {
    "id": "knu",

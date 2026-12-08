@@ -1360,33 +1360,231 @@
  },
  "knu": {
   "교과": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "교과우수자",
-    "지역인재",
-    "지역인재 기초생활수급자등 대상자"
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 5,
+     "label": "경상·간호·사범·행정·자율전공 (상위 2개 영역 등급합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "flags": {
+      "math": "require"
+     },
+     "label": "IT대학·AI대학 (수학 포함 2개 영역 등급합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "flags": {
+      "math": "require"
+     },
+     "label": "공과·첨단기술융합·공학첨단자율 (수학 포함 2개 영역 등급합 6)"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 6,
+     "label": "인문·사회·자연·농생대·생활과학 (상위 2개 영역 등급합 6)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "flags": {
+      "math": "require"
+     },
+     "label": "의예과·치의예과 (수학 포함 3개 영역 등급합 4)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "flags": {
+      "math": "require"
+     },
+     "label": "수의예과·약학과 (수학 포함 3개 영역 등급합 5)"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "생태환경대학(상주)",
+    "과학기술대학(상주)",
+    "자율미래인재학부(상주)"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    6
+   ],
+   "has_any_none": true
   },
   "종합": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "일반학생"
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 4,
+     "label": "일반학생 · 경상·간호·사범·행정·자율전공 (교과 기준 1등급 하향, 상위 2합 4)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 4,
+     "flags": {
+      "math": "require"
+     },
+     "label": "일반학생 · IT대학·AI대학 (1등급 하향, 수학 포함 2합 4)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "flags": {
+      "math": "require"
+     },
+     "label": "일반학생 · 공과·첨단기술융합·공학첨단자율 (1등급 하향, 수학 포함 2합 5)"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 5,
+     "label": "일반학생 · 인문·사회·자연·농생대·생활과학 (1등급 하향, 상위 2합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 3,
+     "flags": {
+      "math": "require"
+     },
+     "label": "의예과·치의예과 일반학생·지역인재·학교장추천 (1등급 하향, 수학 포함 3합 3)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 3,
+     "flags": {
+      "math": "require"
+     },
+     "label": "지역의사선발 의예과 (1등급 하향, 수학 포함 3합 3)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "flags": {
+      "math": "require"
+     },
+     "label": "수의예과·약학과 일반학생 (1등급 하향, 수학 포함 3합 4)"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "생태환경대학(상주)",
+    "과학기술대학(상주)",
+    "자율미래인재학부(상주)"
+   ],
+   "applied": [],
+   "range": [
+    3,
+    5
+   ],
+   "has_any_none": true
   },
   "논술": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 5,
+     "label": "경상·간호·사범·행정·자율전공 (상위 2개 영역 등급합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 5,
+     "flags": {
+      "math": "require"
+     },
+     "label": "IT대학·AI대학 (수학 포함 2개 영역 등급합 5)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "flags": {
+      "math": "require"
+     },
+     "label": "공과·첨단기술융합·공학첨단자율 (수학 포함 2개 영역 등급합 6)"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 6,
+     "label": "인문·사회·자연·농생대·생활과학 (상위 2개 영역 등급합 6)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "flags": {
+      "math": "require"
+     },
+     "label": "의예과·치의예과 (수학 포함 3개 영역 등급합 4)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "flags": {
+      "math": "require"
+     },
+     "label": "수의예과·약학과 (수학 포함 3개 영역 등급합 5)"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "생태환경대학(상주)",
+    "과학기술대학(상주)",
+    "자율미래인재학부(상주)"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    6
+   ],
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 1,
+     "limit": 4,
+     "label": "미술학과·디자인학과 (상위 1개 영역 4등급)"
+    },
+    {
+     "kind": "topN",
+     "count": 2,
+     "limit": 5,
+     "label": "체육교육과 (상위 2개 영역 등급합 5)"
+    }
+   ],
+   "none": [
+    "음악학과",
+    "국악학과",
+    "체육학부(체육학전공)",
+    "섬유패션디자인학부(패션디자인전공)",
+    "특기자(체육)"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    5
+   ],
+   "has_any_none": true
   }
  },
  "jnu": {

@@ -536,19 +536,20 @@
   {
    "id": "jbnu",
    "name": "전북대학교",
-   "campus": "전주캠퍼스",
+   "campus": "전주캠퍼스 · 익산 특성화캠퍼스",
    "region": "지방",
    "types": [
+    "학생부종합",
     "학생부교과",
-    "학생부종합"
+    "실기"
    ],
-   "quota": "수시 3,507명 (교과 2,337 · 종합 907 외 263)",
-   "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "교과 2,337명 중심 | 지역인재 2유형 운영",
-   "keywords": "학생부교과 학생부종합 지역인재",
-   "noticeUrl": "https://enter.jbnu.ac.kr/submenu.do?menuurl=fpotGuatDnhsqjCnl16KOw%3D%3D",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정원 외 포함 수시 3,507명 (학생부종합 907 · 학생부교과 2,337 · 예체능-실기 136 · 전형기간 자율화 127)",
+   "schedule": "원서 2026. 9. 7.(월) 09:00 ~ 9. 11.(금) 19:00",
+   "summary": "2027 변경 | 지역의사선발 신설 21명(10년 의무복무) · 종합 지역인재1(호남) 107·지역인재2(전북) 6 신설 · 지원횟수 종합 2·교과 3·실기 1(최대 6회)",
+   "keywords": "학생부종합 학생부교과 실기 지역인재 지역의사선발 큰사람",
+   "noticeUrl": "https://enter.jbnu.ac.kr/submenu.do?menuurl=n5%2fP1yX8Zyh%2fvtvla1KeyA%3d%3d&",
+   "pdfUrl": "https://enter.jbnu.ac.kr/submenu.do?menuurl=iRpJZN81uYxYKEjgpdzo4Q%3d%3d&",
+   "shortsUrl": "https://youtube.com/shorts/rn-o7Hq7y8Q"
   },
   {
    "id": "cnu",

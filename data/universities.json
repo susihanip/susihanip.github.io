@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "channel": {
   "name": "수시한입",
   "handle": "@susihanip",
@@ -518,20 +518,20 @@
   {
    "id": "jnu",
    "name": "전남대학교",
-   "campus": "광주캠퍼스",
+   "campus": "광주 용봉 · 여수",
    "region": "지방",
    "types": [
     "학생부교과",
     "학생부종합",
-    "논술"
+    "실기"
    ],
-   "quota": "수시 3,838명 (교과 2,593 · 종합 1,100 · 논술 145)",
+   "quota": "정원 외 포함 3,965명 (교과 2,630 · 종합 1,190 · 실기·실적 145)",
    "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "교과 2,593명으로 68% | 조기취업형계약학과 운영 | 광주·여수 캠퍼스 구분",
-   "keywords": "학생부교과 학생부종합 논술 지역인재 조기취업",
-   "noticeUrl": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=list&cate=1565",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "summary": "수시 3,965명, 논술 전형 없음 | 2027 지역의사_진료권 신설 22명 | 여수 공학대학 계열제 개편",
+   "keywords": "학생부교과 학생부종합 실기 지역인재 지역의사 진료권 조기취업 계약학과 여수",
+   "noticeUrl": "https://admission.jnu.ac.kr/Susi/Notice",
+   "pdfUrl": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2027/2027-susi-0827.pdf",
+   "shortsUrl": "https://youtube.com/shorts/v_DPtESXamc"
   },
   {
    "id": "jbnu",

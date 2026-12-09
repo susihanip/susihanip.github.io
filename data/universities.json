@@ -572,20 +572,20 @@
   {
    "id": "cbnu",
    "name": "충북대학교",
-   "campus": "청주캠퍼스",
+   "campus": "청주 개신캠퍼스 · 오송 · 세종",
    "region": "지방",
    "types": [
     "학생부교과",
     "학생부종합",
-    "논술"
+    "실기"
    ],
-   "quota": "수시 2,744명 (교과 1,620 · 종합 1,053 · 논술 41 외 30)",
+   "quota": "정원 외 포함 수시 2,744명 (학생부교과 1,516 · 학생부종합 934 · 실기/실적 41 + 정원외 253 · 자율화 30)",
    "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "교과 1,620명 중심 | 의예 지역인재·지역의사 운영",
-   "keywords": "학생부교과 학생부종합 논술 지역인재",
-   "noticeUrl": "https://ipsi.cbnu.ac.kr/kor/rolling/doctrine/list.do",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "summary": "2027 수시 지역의사선발 26명 신설 | 면접 미실시 일괄합산 | 의예과 교과 3합 4",
+   "keywords": "학생부교과 학생부종합 지역인재 지역의사 실기",
+   "noticeUrl": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000001/lst.do",
+   "pdfUrl": "https://ipsi.chungbuk.ac.kr/kor/rolling/doctrine/view.do",
+   "shortsUrl": "https://youtube.com/shorts/rW434LU3PRo"
   },
   {
    "id": "kangwon",

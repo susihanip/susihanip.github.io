@@ -4,7 +4,7 @@
   "base_year": "2027학년도",
   "source": "대입정보포털 어디가(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」 + 수시한입 요강 요약",
   "note": "전형·모집단위·계열별로 기준이 달라 대표값만 담았습니다. 탐구 반영 과목 수, 영어·한국사 조건은 각 대학 요강 원문을 확인하세요.",
-  "collected_at": "2026-12-09"
+  "collected_at": "2026-12-10"
  },
  "snu": {
   "종합": {
@@ -2416,47 +2416,117 @@
    "criteria": [
     {
      "kind": "sum",
+     "count": 3,
+     "limit": 4,
+     "label": "의예과(일반)"
+    },
+    {
+     "kind": "sum",
      "count": 2,
      "limit": 5,
-     "label": "우주항공방산대학"
+     "label": "항공우주공학부"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 5,
+     "label": "약학과(일반)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "영어교육·수학교육"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "의예과·약학과(지역) · 수의예과"
     },
     {
      "kind": "sum",
      "count": 2,
      "limit": 7,
-     "label": "일반"
+     "label": "국어교육·생물교육·화학교육"
     },
     {
      "kind": "sum",
      "count": 2,
      "limit": 8,
-     "label": "간호대학"
+     "label": "간호학과 · 사범대(교육·역사·유아·윤리·일반사회·일어·지리·체육교육)"
     },
     {
      "kind": "sum",
      "count": 2,
      "limit": 9,
-     "label": "법과대학"
+     "label": "법학부"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 10,
+     "label": "AI컴퓨터·IT공과·경영·기계·사회복지·자연대·환경생명화학·미술교육"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 12,
+     "label": "경제·심리·정치외교·행정·미디어커뮤니케이션"
     }
    ],
-   "none": [],
+   "none": [
+    "인문대학",
+    "해양과학대학",
+    "자율전공학부",
+    "사회학과",
+    "아동가족학과",
+    "식품영양학과",
+    "의류학과",
+    "지질과학과",
+    "항노화신소재과학과",
+    "건설환경공과대학",
+    "음악교육과"
+   ],
    "applied": [
-    "지역인재"
+    "일반전형",
+    "지역인재전형",
+    "실기/실적"
    ],
    "range": [
-    5,
+    4,
     12
    ],
-   "has_any_none": false
+   "has_any_none": true
   },
-  "논술": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+  "종합": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "의예과 · 약학과"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "수의예과 · 약학과(지역 기초·기초)"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "그 외 전 모집단위"
+   ],
+   "applied": [
+    "일반전형",
+    "지역인재전형",
+    "지역의사선발전형"
+   ],
+   "range": [
+    6,
+    7
+   ],
+   "has_any_none": true
   }
  },
  "kmou": {

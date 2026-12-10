@@ -2383,32 +2383,102 @@
  },
  "jeju": {
   "교과": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "일반학생"
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 9,
+     "label": "인문대·사회대·경상대"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 6,
+     "label": "의예과(수학 포함)·지역의사"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 7,
+     "label": "수의예과·약학과(수학 포함)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 8,
+     "label": "초등교육학부"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 10,
+     "label": "생명대·해양대·자연대·공과대"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 10,
+     "label": "사범대(수학교육과 제외)"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 10,
+     "label": "수학교육과(수학 포함)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 11,
+     "label": "글로벌자율학부"
+    },
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 11,
+     "label": "간호학과"
+    }
    ],
-   "range": null,
-   "has_any_none": false
+   "none": [
+    "야간 모집단위"
+   ],
+   "applied": [
+    "일반학생",
+    "지역인재",
+    "지역의사",
+    "지역인재고른기회"
+   ],
+   "range": [
+    6,
+    11
+   ],
+   "has_any_none": true
   },
   "종합": {
    "criteria": [],
    "none": [
     "일반학생",
-    "사회통합"
+    "지역인재",
+    "지역의사",
+    "사회통합",
+    "고른기회",
+    "농어촌학생",
+    "특성화고졸업자",
+    "특수교육대상자"
    ],
    "applied": [],
    "range": null,
    "has_any_none": true
   },
-  "논술": {
+  "실기": {
    "criteria": [],
-   "none": [],
-   "applied": [
-    "논술"
+   "none": [
+    "실기 일반학생",
+    "체육특기자"
    ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
   }
  },
  "gnu": {

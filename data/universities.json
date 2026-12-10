@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "channel": {
   "name": "수시한입",
   "handle": "@susihanip",
@@ -590,20 +590,20 @@
   {
    "id": "kangwon",
    "name": "강원대학교",
-   "campus": "춘천캠퍼스",
+   "campus": "춘천캠퍼스 · 삼척(도계포함)캠퍼스",
    "region": "지방",
    "types": [
     "학생부교과",
     "학생부종합",
-    "논술"
+    "실기"
    ],
-   "quota": "수시 3,872명 (교과 2,433 · 종합 1,224 · 논술 215)",
-   "schedule": "2026. 9. 7. ~ 9. 11.",
-   "summary": "교과 2,433명 중심 | 춘천·삼척·도계 캠퍼스",
-   "keywords": "학생부교과 학생부종합 논술 지역인재",
-   "noticeUrl": "https://admission.kangwon.ac.kr/admission/index.do",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정원 외 포함 수시 4,463명 (학생부교과 2,470 · 학생부종합 1,224 · 실기/실적 215 + 정원 외 554)",
+   "schedule": "2026. 9. 7. ~ 9. 11. 20:00",
+   "summary": "2027 수시 지역의사선발 39명 신설 | 교과 100% 일괄·면접 없음 | 의예과 지역교과 3합 6",
+   "keywords": "학생부교과 학생부종합 지역인재 지역의사 실기 춘천 삼척 도계",
+   "noticeUrl": "https://www.kangwon.ac.kr/admission/bbs/1165/detail.do?pstSn=1875",
+   "pdfUrl": "https://admission.kangwon.ac.kr/admission/extn/1174/ipsi-book-aply-usr/list.do",
+   "shortsUrl": "https://youtube.com/shorts/vNbUgw5fDJk"
   },
   {
    "id": "jeju",

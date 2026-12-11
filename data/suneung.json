@@ -4348,21 +4348,52 @@
  },
  "snue": {
   "교과": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "학교장추천 (한국사 4등급 이내)"
+    }
+   ],
    "none": [],
    "applied": [
     "학교장추천"
    ],
-   "range": null,
+   "range": [
+    6,
+    6
+   ],
    "has_any_none": false
   },
   "종합": {
-   "criteria": [],
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "교직인성우수자 (한국사 4등급 이내)"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 8,
+     "label": "기회균형Ⅰ·Ⅱ·북한이탈 (한국사 4등급 이내)"
+    }
+   ],
    "none": [],
    "applied": [
-    "교직인성우수자"
+    "교직인성우수자",
+    "국가보훈대상자",
+    "농어촌학생",
+    "기초생활수급자등",
+    "장애인등대상자",
+    "북한이탈학생"
    ],
-   "range": null,
+   "range": [
+    6,
+    8
+   ],
    "has_any_none": false
   }
  },

@@ -1403,18 +1403,18 @@
   {
    "id": "snue",
    "name": "서울교육대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울캠퍼스(서초구 서초중앙로 96 · 2·3호선 교대역)",
    "types": [
     "학생부교과",
     "학생부종합"
    ],
-   "quota": "수시 235명 · 2027학년도 총 353명 중",
-   "schedule": "2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "학생부교과·종합 병행 | 수시 모집요강 입학처 게시",
+   "quota": "정원 외 포함 수시 245명 (학생부교과 학교장추천 40 · 학생부종합 교직인성 150 · 기회균형Ⅰ 국가보훈 5·농어촌 10 + 정원 외 40)",
+   "schedule": "2026. 9. 8.(화) 10:00 ~ 9. 11.(금) 18:00 (인터넷만)",
+   "summary": "초등교육학과 단일 모집단위 | 2027년 교직인성우수자 100→150명·수능최저 4합 10→2합 6 완화 | 면접 11. 21.",
    "keywords": "학생부교과 학생부종합 서울교육",
-   "noticeUrl": "https://admission.snue.ac.kr/admission/main.do",
-   "pdfUrl": "",
-   "shortsUrl": "",
+   "noticeUrl": "https://admission.snue.ac.kr/admission/na/ntt/selectNttInfo.do?bbsId=3068&mi=3366&nttSn=11182",
+   "pdfUrl": "https://admission.snue.ac.kr/common/nttFileDownload.do?fileKey=663bcd2c861f0df3d2d5578287385b6d&bbsId=3068",
+   "shortsUrl": "https://youtube.com/shorts/rSmHI5NMc8E",
    "region": "서울"
   },
   {

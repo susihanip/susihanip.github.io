@@ -1420,18 +1420,18 @@
   {
    "id": "ginue",
    "name": "경인교육대학교",
-   "campus": "인천·안양캠퍼스",
+   "campus": "인천(계양) · 경기(안양) — 1·2학년 인천, 3·4학년 경기캠퍼스",
    "types": [
     "학생부교과",
     "학생부종합"
    ],
-   "quota": "수시 402명 · 2027학년도 총 584명 중",
-   "schedule": "2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "학생부교과 중심 | 수시 모집요강 입학본부 게시",
-   "keywords": "학생부교과 학생부종합 경인교육",
-   "noticeUrl": "https://ipsi.ginue.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN019",
-   "pdfUrl": "",
-   "shortsUrl": "",
+   "quota": "정원 외 포함 수시 402명 (정원 내 358 + 정원 외 44) — 학교장추천 110 · 교직적성 226 · 국가보훈 4 · 저소득층 18 · 농어촌 21 · 장애인 20 · 서해5도 3 / 2027학년도 총 584명(정시 182)",
+   "schedule": "2026. 9. 7.(월) 09:00 ~ 9. 11.(금) 18:00",
+   "summary": "초등교육과 단일 모집단위 402명 | 학생부종합(교직적성) 225→226명 증원 | 2027학년도 입학생부터 1·2학년 인천 · 3·4학년 경기(안양)캠퍼스 | 수능최저는 학교장추천만 4개 영역 합 14(종합 6개 전형 미적용) | 면접은 비대면 동영상 Pass 300점/Fail 0점",
+   "keywords": "경인교육대학교 경인교대 초등교육과 교직적성 학교장추천 비대면면접 인천캠퍼스 안양 경기캠퍼스 수능최저 초등교사",
+   "noticeUrl": "https://www.ginue.ac.kr/ipsi/CMS/Board/Board.do?board_seq=46345&mCode=MN019&mgr_seq=134&mode=view",
+   "pdfUrl": "https://www.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzczNTIsWQ==",
+   "shortsUrl": "https://youtube.com/shorts/xcYXTHr-HOY",
    "region": "수도권"
   },
   {

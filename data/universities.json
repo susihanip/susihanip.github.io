@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "channel": {
     "name": "수시한입",
     "handle": "@susihanip",
@@ -1470,17 +1470,17 @@
     {
       "id": "dnue",
       "name": "대구교육대학교",
-      "campus": "대구캠퍼스",
+      "campus": "대구 남구 중앙대로 219(대명동) · 지하철 1호선 교대역 4번 출구 도보 5분",
       "types": [
         "학생부종합"
       ],
-      "quota": "수시 310명 · 2027학년도 총 402명 중",
-      "schedule": "2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)",
-      "summary": "초등교육과 중심 모집 | 2027 수시 모집요강 입학안내 게시",
+      "quota": "정원 외 포함 수시 310명 (정원 내 282 — 참스승 50 · 대구지역인재 90 · 경북지역인재 127 · 다문화가족 3 · 국가보훈 6 · 사회배려자 6 / 정원 외 28 — 농어촌 15 · 장애인등 10 · 서해5도 3)",
+      "schedule": "2026. 9. 7.(월) 10:00 ~ 9. 11.(금) 18:00 (유웨이어플라이, 인터넷만)",
+      "summary": "초등교육과 단일 모집 · 2027 다문화가족 특별전형 신설 3명 · 대구지역인재 100→90 · 경북지역인재 120→127 · 수능최저 9개 전형 미적용 · 1단계 서류 700점 → 2단계 700+면접 300 · 성비 상한 70%",
       "keywords": "학생부종합 대구교육",
-      "noticeUrl": "http://admission.dnue.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN019",
-      "pdfUrl": "",
-      "shortsUrl": "",
+      "noticeUrl": "https://admission.dnue.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN019",
+      "pdfUrl": "https://webbook.dnue.ac.kr/storages/6672cfd4-9c1c-418f-bde7-900e412a9ab0/assets/shared/2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C_%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+      "shortsUrl": "https://youtube.com/shorts/LRtblwEgawo",
       "region": "지방"
     },
     {

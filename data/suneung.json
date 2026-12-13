@@ -5416,5 +5416,71 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "cnue": {
+  "종합": {
+   "criteria": [
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 9,
+     "label": "교직적·인성인재 (국·수·영·탐 상위 3개 영역 등급합 · 한국사 4등급 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 10,
+     "label": "강원교육인재 (상위 3개 영역 등급합 · 한국사 4등급 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 12,
+     "label": "국가보훈대상자·다문화가정의 자녀 (상위 3개 영역 등급합 · 한국사 4등급 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 12,
+     "label": "농어촌학생·기초생활수급자 및 차상위계층 (상위 3개 영역 등급합 · 한국사 4등급 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    },
+    {
+     "kind": "topN",
+     "count": 3,
+     "limit": 14,
+     "label": "특수교육대상자 (상위 3개 영역 등급합 · 한국사 4등급 이내)",
+     "flags": {
+      "hanguksa": 4
+     }
+    }
+   ],
+   "none": [],
+   "applied": [
+    "교직적·인성인재",
+    "강원교육인재",
+    "국가보훈대상자",
+    "다문화가정의 자녀",
+    "농어촌학생",
+    "기초생활수급자 및 차상위계층",
+    "특수교육대상자"
+   ],
+   "range": [
+    9,
+    14
+   ],
+   "has_any_none": false
+  }
  }
 }

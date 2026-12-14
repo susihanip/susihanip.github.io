@@ -5500,5 +5500,61 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "suwon": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 4,
+     "label": "고교추천"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 7,
+     "label": "교과우수"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 6,
+     "label": "교과우수 간호학과"
+    }
+   ],
+   "none": [
+    "면접위주교과",
+    "기회균형",
+    "고운사회",
+    "농어촌",
+    "특성화고졸업",
+    "특성화고 재직자"
+   ],
+   "applied": [],
+   "range": [
+    4,
+    7
+   ],
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [],
+   "none": [
+    "교과논술"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

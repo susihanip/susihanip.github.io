@@ -5556,5 +5556,48 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "yongin": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 3,
+     "limit": 9,
+     "label": "교과성적우수자 경찰행정학과"
+    },
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 8,
+     "label": "교과성적우수자 인문사회·자연과학"
+    }
+   ],
+   "none": [
+    "일반학생",
+    "자율전공",
+    "기회균형",
+    "농어촌",
+    "특성화고졸업"
+   ],
+   "applied": [],
+   "range": [
+    9,
+    8
+   ],
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "일반학생(사범·예체능)",
+    "기회균형(사범·예체능)",
+    "농어촌(예체능)",
+    "체육우수자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

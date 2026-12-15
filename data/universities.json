@@ -2015,20 +2015,20 @@
   {
    "id": "gangnam",
    "name": "강남대학교",
-   "campus": "경기 용인캠퍼스",
+   "campus": "경기 용인캠퍼스 (기흥구 강남로 40 · 에버라인 강남대역)",
    "types": [
     "학생부교과",
     "학생부종합",
     "논술",
     "실기"
    ],
-   "quota": "수시 1,056명 · 2027학년도 총 1,614명 중",
-   "schedule": "2026. 9. 7.(월) ~ 9. 11.(금)",
-   "summary": "교과 324 · 종합 308 · 논술 309 · 실기 86 · 기타 29 | 전형기간 자율모집 26명",
+   "quota": "정원 외 포함 수시 1,053명 (정원 내 959 + 정원 외 94) — 논술 309 · 지역균형 185 · 학교생활우수자1 239 · 학교생활우수자2 55 · 실기 86 · 농어촌 40 · 만학도 26 · 국가보훈 19 · 기초차상위 58 · 특성화고 22 · 장애인 등 14 / 입학정원 1,491명",
+   "schedule": "2026. 9. 7.(월) ~ 9. 11.(금) 18:00 (인터넷만)",
+   "summary": "2027학년도 주요 변경: 체육학과 수시 학생부 20% + 실기 80%(전년 30+70), 정시 수능 20% + 실기 80%, 실기 종목에 사이드 스텝 추가 | 수능최저는 지역균형 주간만 1개 영역 3등급 이내, 야간·논술·종합·실기·정원 외 전형은 미적용 | 원서 9. 7.~9. 11. 18:00, 실기 10. 17.~10. 18., 면접 11. 7.~11. 8., 논술 11. 28., 합격 12. 18.",
    "keywords": "학생부교과 학생부종합 논술 실기 강남",
-   "noticeUrl": "http://admission.kangnam.ac.kr/jeonhyung/yogang.htm?ctg_cd=susi1",
-   "pdfUrl": "http://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=paper&file_seq=4167",
-   "shortsUrl": "",
+   "noticeUrl": "https://admission.kangnam.ac.kr/doumi/notice.htm?bbsid=notice&bltn_seq=39536&mode=view",
+   "pdfUrl": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4166",
+   "shortsUrl": "https://youtube.com/shorts/9KmZq_boZBk",
    "region": "수도권"
   },
   {

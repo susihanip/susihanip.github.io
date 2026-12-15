@@ -5599,5 +5599,57 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "gangnam": {
+  "교과": {
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 1,
+     "limit": 3,
+     "label": "지역균형 (주간 · 국·영·수·탐구 1과목 중 1개 영역)"
+    }
+   ],
+   "none": [
+    "지역균형 (야간 모집단위)"
+   ],
+   "applied": [
+    "지역균형"
+   ],
+   "range": [
+    3,
+    3
+   ],
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "학교생활우수자1",
+    "학교생활우수자2",
+    "장애인 등 대상자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [],
+   "none": [
+    "논술"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기 (디자인·체육·음악)"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

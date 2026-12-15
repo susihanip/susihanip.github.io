@@ -5688,5 +5688,43 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "daejin": {
+  "교과": {
+   "criteria": [],
+   "none": [
+    "학생부우수자",
+    "종단추천자",
+    "학교장추천",
+    "취업자",
+    "고른기회",
+    "밝은사회",
+    "농어촌학생",
+    "특성화고교졸업자",
+    "기초생활·차상위",
+    "특성화고졸재직자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "윈윈대진"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

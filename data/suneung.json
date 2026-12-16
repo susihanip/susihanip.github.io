@@ -5765,5 +5765,51 @@
    "range": null,
    "has_any_none": true
   }
+ },
+ "shinhan": {
+  "교과": {
+   "criteria": [],
+   "none": [
+    "일반전형",
+    "학생부우수자",
+    "농어촌",
+    "교육기회균형",
+    "특성화고교졸업자"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "신한국인",
+    "사회기여자",
+    "기회균형"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "논술": {
+   "criteria": [],
+   "none": [
+    "논술전형"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "실기우수자",
+    "실적우수자(태권도학부)",
+    "실적우수자2(바둑콘텐츠학과)"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
+  }
  }
 }

@@ -2125,20 +2125,20 @@
   {
    "id": "shinhan",
    "name": "신한대학교",
-   "campus": "경기 의정부·동두천캠퍼스",
+   "campus": "경기 의정부캠퍼스 · 동두천캠퍼스(간호학과)",
    "types": [
     "학생부교과",
     "학생부종합",
     "논술",
     "실기"
    ],
-   "quota": "수시 1,253명 · 2027학년도 총 1,510명 중",
-   "schedule": "2026. 9. 7.(월) ~ 9. 11.(금) (수시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "교과 652 · 종합 194 · 논술 192 · 실기 187 · 기타 28",
-   "keywords": "학생부교과 학생부종합 논술 실기 신한",
-   "noticeUrl": "https://ipsi.shinhan.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": "",
+   "quota": "정원 외 포함 수시 1,239명 (정원 내 1,162 · 정원 외 77) — 일반 404 · 학생부우수자 173 · 신한국인 138 · 사회기여자 12 · 기회균형 74 · 논술 186 · 실기우수자 136 · 실적우수자(태권도) 36 · 실적우수자2(바둑) 3 · 농어촌 37 · 교육기회균형 24 · 특성화고 16",
+   "schedule": "2026. 9. 7.(월) 09:00 ~ 9. 11.(금) 23:59 (진학어플라이)",
+   "summary": "2027 변경: AI융합대학 신설 · K-CULTURE대학(자율전공)·바둑콘텐츠학과·미디어영상학과 신설 · K-POP학과 통합선발 · 논술 국어7+수학7 · 종합 전공적합 50%",
+   "keywords": "학생부교과 학생부종합 논술 실기 신한 신한대학교",
+   "noticeUrl": "https://ipsi.shinhan.ac.kr/adm/info.do?cateId=1&bbsId=BBSMSTR_000000000051&relateImagePath=svis_1",
+   "pdfUrl": "https://ipsi.shinhan.ac.kr/adm/FileDown.do?atchFileId=FILE_000000000000070&fileSn=1",
+   "shortsUrl": "https://youtube.com/shorts/c0Nl3DZxLUA",
    "region": "수도권"
   },
   {

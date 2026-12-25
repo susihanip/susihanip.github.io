@@ -4,7 +4,7 @@
   "base_year": "2027학년도",
   "source": "대입정보포털 어디가(KCUE) 2027학년도 대학별 전형평가기준 「전형별 주요사항」 + 수시한입 요강 요약",
   "note": "전형·모집단위·계열별로 기준이 달라 대표값만 담았습니다. 탐구 반영 과목 수, 영어·한국사 조건은 각 대학 요강 원문을 확인하세요.",
-  "collected_at": "2026-12-24"
+  "collected_at": "2026-12-25"
  },
  "snu": {
   "종합": {
@@ -4239,13 +4239,55 @@
  },
  "hknu": {
   "교과": {
-   "criteria": [],
-   "none": [],
-   "applied": [
-    "일반 ( 평택 )"
+   "criteria": [
+    {
+     "kind": "sum",
+     "count": 2,
+     "limit": 8,
+     "label": "일반전형(안성)",
+     "src": "summary"
+    }
    ],
+   "none": [
+    "일반전형(평택)",
+    "지역균형선발",
+    "특수교육대상자",
+    "잠재력우수자",
+    "사회통합",
+    "특성화고교졸업자",
+    "농어촌학생",
+    "기초생활수급자 등",
+    "서해5도"
+   ],
+   "applied": [
+    "일반전형(안성)"
+   ],
+   "range": [
+    8,
+    8
+   ],
+   "has_any_none": true
+  },
+  "실기": {
+   "criteria": [],
+   "none": [
+    "디자인",
+    "체육특기자",
+    "음악특기자"
+   ],
+   "applied": [],
    "range": null,
-   "has_any_none": false
+   "has_any_none": true
+  },
+  "종합": {
+   "criteria": [],
+   "none": [
+    "잠재력우수자",
+    "사회통합"
+   ],
+   "applied": [],
+   "range": null,
+   "has_any_none": true
   }
  },
  "koreatech": {
